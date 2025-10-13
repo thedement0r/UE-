@@ -1,0 +1,7 @@
+# Git LFS binary assets (у тебе це буде налаштовано через .gitattributes)
+*.uasset
+*.umap
+
+# IDE helper folders
+.vscode/
+.idea/
